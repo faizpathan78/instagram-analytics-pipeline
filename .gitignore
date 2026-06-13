@@ -1,0 +1,7 @@
+.env
+venv/
+social-media-project/
+__pycache__/
+*.pyc
+logs/
+output/
